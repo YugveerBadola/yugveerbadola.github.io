@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yugveer Badola | Economics & Finance, Ashoka University</title>
+<meta name="description" content="Yugveer Badola: Economics & Finance student at Ashoka University. IPO and DRHP work at Holani Consultants, fest sponsorships, research and technical projects.">
+<meta property="og:title" content="Yugveer Badola">
+<meta property="og:description" content="Economics & Finance, Ashoka University. Five IPO mandates, ₹40L+ in sponsorships raised, and an automated hydroponic farm.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E1B2C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230E1B2C'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23F6F7F9' text-anchor='middle'%3EYB%3C/text%3E%3Crect x='14' y='50' width='36' height='3' fill='%23B3261E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.className="js";</script>
+<style>
+  :root{
+    --ink:#0E1B2C;        /* navy ink, primary text and dark surfaces */
+    --paper:#F6F7F9;      /* cool white page */
+    --sheet:#FFFFFF;      /* the prospectus sheet */
+    --herring:#B3261E;    /* red herring red, used sparingly */
+    --slate:#56606F;      /* secondary text */
+    --rule:#D3D8E0;       /* hairlines */
+    --serif:"Bodoni Moda", "Didot", Georgia, serif;
+    --sans:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --measure:68ch;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--herring);outline-offset:3px;border-radius:2px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+
+  /* reading progress: a single red rule along the top */
+  #progress{position:fixed;inset:0 auto auto 0;height:3px;width:0;background:var(--herring);z-index:60}
+
+  /* nav */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(246,247,249,.88);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+  header.nav.scrolled{border-bottom-color:var(--rule)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px}
+  .mono{font-family:var(--serif);font-weight:600;font-size:22px;text-decoration:none;letter-spacing:.01em}
+  .mono span{color:var(--herring)}
+  .nav nav{display:flex;align-items:center;gap:26px;font-size:15px}
+  .nav nav a{text-decoration:none;color:var(--slate)}
+  .nav nav a:hover{color:var(--ink)}
+  .nav nav a.btn,.nav nav a.btn:hover{color:var(--paper)}
+  .kbd-hint{font-size:13px;color:var(--slate);border:1px solid var(--rule);border-radius:6px;padding:3px 8px;background:var(--sheet);cursor:pointer;font-family:var(--sans)}
+  .btn{display:inline-flex;align-items:center;gap:8px;font:500 15px var(--sans);text-decoration:none;padding:10px 16px;border-radius:6px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
+  .btn:hover{background:#1B2E48}
+  .btn.ghost{background:transparent;color:var(--ink)}
+  .btn.ghost:hover{background:var(--sheet)}
+
+  /* hero: the prospectus cover */
+  .hero{padding:56px 0 88px}
+  .sheet{position:relative;background:var(--sheet);border:1px solid var(--rule);box-shadow:0 1px 0 var(--rule),0 24px 60px -30px rgba(14,27,44,.35);padding:56px 64px 48px;max-width:980px}
+  .sheet::before{content:"";position:absolute;inset:10px;border:1px solid var(--rule);pointer-events:none}
+  .cover-top{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;color:var(--slate);font-size:14px}
+  .cover-top p{margin:0}
+  .stamp{color:var(--herring);border:2px solid var(--herring);padding:6px 12px 5px;font:600 15px var(--serif);letter-spacing:.06em;transform:rotate(-4deg);display:inline-block;white-space:nowrap}
+  .hero h1{font:500 clamp(52px,8.6vw,112px)/.95 var(--serif);letter-spacing:-.02em;margin:40px 0 18px}
+  .hero .role{font-size:19px;color:var(--slate);margin:0 0 30px;max-width:44ch}
+  .hero .role strong{color:var(--ink);font-weight:500}
+  .draw{height:1px;background:var(--ink);transform-origin:left;margin:0 0 22px}
+  .lede{font-size:20px;line-height:1.55;max-width:52ch;margin:0 0 34px}
+
+  /* disclosure table instead of stat tiles */
+  .disclosure{width:100%;border-collapse:collapse;font-size:16px;margin:0 0 30px}
+  .disclosure caption{text-align:left;font:500 15px var(--sans);color:var(--slate);padding-bottom:10px}
+  .disclosure td{padding:11px 0;border-top:1px solid var(--rule);vertical-align:baseline}
+  .disclosure tr:last-child td{border-bottom:1px solid var(--rule)}
+  .disclosure td.fig{font:500 26px/1 var(--serif);white-space:nowrap;padding-right:28px;width:1%}
+  .disclosure td.src{color:var(--slate);font-size:14px;text-align:right;padding-left:20px;white-space:nowrap}
+  .cover-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .fine{margin:30px 0 0;font-size:13px;color:var(--herring);max-width:70ch}
+
+  /* sections */
+  section.block{padding:72px 0;border-top:1px solid var(--rule)}
+  .block-head{display:grid;grid-template-columns:260px 1fr;gap:48px}
+  .block h2{font:500 40px/1.1 var(--serif);margin:0;letter-spacing:-.01em;position:sticky;top:96px}
+  .block-body{max-width:var(--measure)}
+  .about p{font-size:19px;margin:0 0 18px}
+
+  /* experience timeline: genuinely chronological */
+  .entry{position:relative;padding:0 0 40px 28px;border-left:1px solid var(--rule)}
+  .entry:last-child{padding-bottom:0}
+  .entry::before{content:"";position:absolute;left:-5px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--sheet);border:1.5px solid var(--ink)}
+  .entry.current::before{background:var(--herring);border-color:var(--herring)}
+  .entry h3{font:600 19px/1.35 var(--sans);margin:0}
+  .entry .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;color:var(--slate);font-size:15px;margin:2px 0 10px}
+  .entry ul{margin:0;padding-left:18px}
+  .entry li{margin:0 0 6px}
+  .entry li::marker{color:var(--herring)}
+  .entry p{margin:0}
+
+  /* leadership: a ledger, not cards */
+  .ledger{width:100%;border-collapse:collapse}
+  .ledger tr{border-top:1px solid var(--rule)}
+  .ledger tr:last-child{border-bottom:1px solid var(--rule)}
+  .ledger td{padding:16px 0;vertical-align:top}
+  .ledger td.when{width:150px;color:var(--slate);font-size:14px;padding-right:20px;padding-top:19px}
+  .ledger h3{font:600 17px/1.35 var(--sans);margin:0}
+  .ledger .pos{color:var(--slate);font-size:15px;margin:2px 0 6px}
+  .ledger p{margin:0;font-size:16px}
+
+  /* projects */
+  .proj{display:grid;grid-template-columns:1fr;gap:0}
+  .proj article{padding:22px 0;border-top:1px solid var(--rule)}
+  .proj article:last-child{border-bottom:1px solid var(--rule)}
+  .proj h3{font:500 26px/1.2 var(--serif);margin:0 0 4px}
+  .proj .meta{color:var(--slate);font-size:15px;margin:0 0 10px}
+  .proj p{margin:0}
+  .proj .figs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+  .proj .figs li{font-size:14px;border:1px solid var(--rule);border-radius:999px;padding:3px 11px;background:var(--sheet)}
+
+  /* education */
+  .edu h3{font:600 19px/1.35 var(--sans);margin:0}
+  .edu .meta{color:var(--slate);font-size:15px;margin:2px 0 10px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
+  .edu .school{margin-bottom:30px}
+  .edu p{margin:0 0 8px}
+  .awards{margin:0;padding-left:18px}
+  .awards li{margin:0 0 4px}
+  .awards li::marker{color:var(--herring)}
+
+  .beyond{display:grid;grid-template-columns:1fr 1fr;gap:30px 40px}
+  .beyond h3{font:600 17px/1.35 var(--sans);margin:0 0 4px}
+  .beyond p{margin:0;font-size:16px}
+  .beyond .meta{color:var(--slate);font-size:14px;margin:0 0 6px}
+
+  /* contact: dark close */
+  footer.contact{background:var(--ink);color:var(--paper);padding:88px 0 40px;margin-top:40px}
+  .contact h2{font:500 clamp(40px,6vw,72px)/1.02 var(--serif);margin:0 0 18px;letter-spacing:-.015em;max-width:16ch}
+  .contact p.sub{color:#B8C1CE;font-size:18px;margin:0 0 36px;max-width:50ch}
+  .channels{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0;border-top:1px solid #2A3A52}
+  .channels a{display:block;padding:20px 20px 20px 0;text-decoration:none;border-bottom:1px solid #2A3A52}
+  .channels a:hover .v{text-decoration:underline;text-decoration-color:var(--herring);text-underline-offset:4px}
+  .channels .k{display:block;font-size:14px;color:#8E99A8;margin-bottom:4px}
+  .channels .v{font-size:18px}
+  .channels a[href=""]{display:none}
+  .colophon{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:#8E99A8;font-size:14px;margin-top:56px}
+  .colophon a{color:#B8C1CE}
+
+  /* quick-jump palette (Ctrl/Cmd K) */
+  .palette{position:fixed;inset:0;background:rgba(14,27,44,.45);display:none;align-items:flex-start;justify-content:center;padding-top:14vh;z-index:100}
+  .palette.open{display:flex}
+  .palette-box{width:min(560px,92vw);background:var(--sheet);border:1px solid var(--rule);border-radius:10px;box-shadow:0 30px 80px -20px rgba(14,27,44,.5);overflow:hidden;animation:pop .16s ease-out}
+  @keyframes pop{from{transform:translateY(6px) scale(.99);opacity:0}to{transform:none;opacity:1}}
+  .palette input{width:100%;border:0;border-bottom:1px solid var(--rule);padding:16px 18px;font:400 17px var(--sans);outline:none;color:var(--ink)}
+  .palette ul{list-style:none;margin:0;padding:6px;max-height:50vh;overflow:auto}
+  .palette li{padding:10px 12px;border-radius:6px;cursor:pointer;display:flex;justify-content:space-between;gap:12px}
+  .palette li span{color:var(--slate);font-size:14px}
+  .palette li[aria-selected="true"]{background:var(--paper);box-shadow:inset 2px 0 0 var(--herring)}
+
+  /* ---------- motion ---------- */
+  /* intro curtain */
+  .curtain{position:fixed;inset:0;background:var(--ink);z-index:200;display:flex;align-items:center;justify-content:center;pointer-events:none}
+  .curtain .cm{font:500 clamp(44px,7vw,72px) var(--serif);color:var(--paper);letter-spacing:.02em;display:flex;align-items:baseline}
+  .curtain .cm i{color:var(--herring);font-style:normal}
+  .curtain .bar{position:absolute;left:50%;bottom:38%;width:140px;height:2px;margin-left:-70px;background:#2A3A52;overflow:hidden}
+  .curtain .bar::after{content:"";position:absolute;inset:0;background:var(--herring);transform:scaleX(0);transform-origin:left;animation:rule .7s .1s cubic-bezier(.6,0,.2,1) forwards}
+  .no-js .curtain{display:none}
+
+  /* letters of the name rise out of a mask */
+  .hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+  .hero h1 .ch{display:inline-block}
+
+  /* tilt */
+  .tiltwrap{perspective:1600px}
+  .sheet{transition:transform .5s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d;will-change:transform}
+
+  /* timeline that draws itself as you scroll */
+  .timeline{position:relative}
+  .timeline .entry{border-left:0}
+  .timeline::before,.timeline::after{content:"";position:absolute;left:0;top:6px;bottom:0;width:1px;background:var(--rule)}
+  .timeline::after{background:var(--herring);width:2px;left:-.5px;transform:scaleY(var(--p,0));transform-origin:top}
+  .entry::before{transition:background .4s,border-color .4s,transform .4s}
+  .entry.lit::before{background:var(--ink);transform:scale(1.25)}
+  .entry.current.lit::before{background:var(--herring)}
+
+  /* ledger hover */
+  .ledger tr{transition:background .35s}
+  .ledger tr:hover{background:linear-gradient(90deg,rgba(179,38,30,.06),rgba(179,38,30,0) 70%)}
+  .ledger h3{background:linear-gradient(var(--herring),var(--herring)) 0 100%/0 1.5px no-repeat;transition:background-size .45s cubic-bezier(.2,.7,.2,1);display:inline}
+  .ledger tr:hover h3{background-size:100% 1.5px}
+
+  .btn{transition:background .2s,transform .25s cubic-bezier(.2,.7,.2,1)}
+  .channels a{position:relative}
+  .channels a::after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--herring);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+  .channels a:hover::after{transform:scaleX(1)}
+
+  @media (prefers-reduced-motion:no-preference){
+    .js .curtain{animation:lift .95s 1.05s cubic-bezier(.76,0,.24,1) forwards}
+    .js .curtain .cm span{display:inline-block;opacity:0;transform:translateY(30px);animation:in .6s cubic-bezier(.2,.7,.2,1) forwards}
+    .js .curtain .cm span:nth-child(2){animation-delay:.08s}.js .curtain .cm span:nth-child(3){animation-delay:.16s}
+
+    /* hero sequence, timed to start as the curtain lifts */
+    .js .hero h1 .ch{transform:translateY(110%);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(1.35s + var(--i) * 32ms)}
+    .js .sheet .seq{opacity:0;transform:translateY(10px);animation:in .8s cubic-bezier(.2,.7,.2,1) forwards}
+    .js .seq.d1{animation-delay:1.3s}.js .seq.d3{animation-delay:1.75s}.js .seq.d4{animation-delay:2.55s}
+    .js .sheet .draw{transform:scaleX(0);animation:rule 1.1s 1.85s cubic-bezier(.6,0,.2,1) forwards}
+    .js .sheet .stamp{opacity:0;animation:stamp .4s 2.7s cubic-bezier(.3,1.6,.5,1) forwards}
+    .js .sheet .disclosure caption{opacity:0;animation:in .6s 2.05s forwards}
+    .js .sheet .disclosure tr{opacity:0;transform:translateX(-12px);animation:in .6s cubic-bezier(.2,.7,.2,1) forwards}
+    .js .sheet .disclosure tr:nth-child(1){animation-delay:2.1s}
+    .js .sheet .disclosure tr:nth-child(2){animation-delay:2.2s}
+    .js .sheet .disclosure tr:nth-child(3){animation-delay:2.3s}
+    .js .sheet .disclosure tr:nth-child(4){animation-delay:2.4s}
+    .js .hero .sheet{opacity:0;animation:sheetin 1.1s 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+
+    /* scroll reveals */
+    .js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--rd,0s)}
+    .js .rv.in{opacity:1;transform:none}
+    .js .block h2.rv{opacity:1;transform:none;clip-path:inset(0 100% 0 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1)}
+    .js .block h2.rv.in{clip-path:inset(0 0 0 0)}
+    .js .block h2.rv{padding-bottom:.12em}
+    .js .figs li.rv{transform:scale(.85)}
+    .js .figs li.rv.in{transform:none}
+    .js .contact h2 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+    .js .contact h2 .wi{display:inline-block;transform:translateY(110%);transition:transform 1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i) * 70ms)}
+    .js .contact h2.in .wi{transform:none}
+  }
+  @media (prefers-reduced-motion:reduce){ .curtain{display:none} }
+  @keyframes in{to{opacity:1;transform:none}}
+  @keyframes rise{to{transform:none}}
+  @keyframes rule{to{transform:scaleX(1)}}
+  @keyframes lift{to{transform:translateY(-100%)}}
+  @keyframes sheetin{from{opacity:0;transform:translateY(40px) rotateX(8deg)}to{opacity:1;transform:none}}
+  @keyframes stamp{from{opacity:0;transform:rotate(-4deg) scale(1.8)}to{opacity:1;transform:rotate(-4deg) scale(1)}}
+
+  @media (max-width:860px){
+    .block-head{grid-template-columns:1fr;gap:22px}
+    .block h2{position:static;font-size:34px}
+    .nav nav a.l{display:none}
+    .kbd-hint{display:none}
+    .beyond{grid-template-columns:1fr}
+  }
+  @media (max-width:600px){
+    body{font-size:16px}
+    .wrap{padding:0 18px}
+    .hero{padding:28px 0 56px}
+    .sheet{padding:34px 24px 30px}
+    .sheet::before{inset:6px}
+    .cover-top{flex-direction:column-reverse;gap:14px}
+    .hero h1{margin-top:22px}
+    .lede{font-size:18px}
+    .disclosure td.src{display:none}
+    .disclosure td.fig{font-size:22px;padding-right:16px}
+    .ledger td.when{display:block;width:auto;padding:16px 0 0}
+    .ledger td{display:block;padding-top:4px}
+    .entry .meta,.edu .meta{flex-direction:column}
+    section.block{padding:56px 0}
+    .nav .btn{padding:8px 12px;font-size:14px}
+  }
+  @media print{
+    header.nav,#progress,.palette,.cover-actions,.kbd-hint{display:none!important}
+    body{background:#fff}
+    .sheet{box-shadow:none}
+    footer.contact{background:#fff;color:var(--ink)}
+  }
+</style>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<div class="curtain" aria-hidden="true"><div class="cm"><span>Y</span><span><i>.</i></span><span>B</span></div><div class="bar"></div></div>
+
+<header class="nav" id="top">
+  <div class="wrap">
+    <a class="mono" href="#top" aria-label="Yugveer Badola, back to top">Y<span>.</span>B</a>
+    <nav aria-label="Sections">
+      <a class="l" href="#experience">Experience</a>
+      <a class="l" href="#leadership">Leadership</a>
+      <a class="l" href="#projects">Projects</a>
+      <a class="l" href="#contact">Contact</a>
+      <button class="kbd-hint" id="paletteHint" type="button" aria-label="Open quick jump">Ctrl K</button>
+      <a class="btn" href="Yugveer_Badola_Resume.pdf" download>Resume (PDF)</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO: styled as the cover of a draft prospectus -->
+  <section class="hero" aria-labelledby="name">
+    <div class="wrap">
+      <div class="tiltwrap"><div class="sheet" id="sheet">
+        <div class="cover-top">
+          <p class="seq d1">Candidate profile, updated December 2026<br>B.Sc. Economics &amp; Finance, Ashoka University, Class of 2029</p>
+          <span class="stamp" aria-hidden="true">DRAFT PROFILE</span>
+        </div>
+
+        <h1 id="name">Yugveer Badola</h1>
+        <p class="role seq d3"><strong>Economics &amp; Finance student</strong> with a minor in Computer Science. Most recently an investment research and corporate finance intern at Holani Consultants.</p>
+        <div class="draw"></div>
+        <p class="lede seq d3">I have worked on five IPO mandates, raised over ₹40 lakh in sponsorships for a student festival, and built an automated hydroponic farm from scratch.</p>
+
+        <table class="disclosure">
+          <caption>Key figures</caption>
+          <tbody>
+            <tr><td class="fig">5</td><td>IPO mandates across aviation, logistics, engineering and jewellery</td><td class="src">Holani, 2026</td></tr>
+            <tr><td class="fig">31 pp</td><td>Industry chapter written for an airport lighting company’s DRHP</td><td class="src">Holani, 2026</td></tr>
+            <tr><td class="fig">₹40L+</td><td>Sponsorships secured for Banjaara, the highest in the fest’s history</td><td class="src">Banjaara, 2026</td></tr>
+            <tr><td class="fig">90%</td><td>Less water per plant on India’s first automated hydroponic vanilla farm</td><td class="src">Research, 2023–25</td></tr>
+          </tbody>
+        </table>
+
+        <div class="cover-actions seq d4">
+          <a class="btn" href="Yugveer_Badola_Resume.pdf" download>Download resume</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+        <p class="fine seq d4">This profile is a working draft and is revised as new mandates close.</p>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="block about" id="about" aria-labelledby="h-about">
+    <div class="wrap block-head">
+      <h2 id="h-about" class="rv">About</h2>
+      <div class="block-body">
+        <p class="rv">I study Economics and Finance at Ashoka University, with a minor in Computer Science. Most of what I do mixes close financial reading with building things: reading a 607-page draft prospectus closely enough to catch 68 inconsistencies in the investor deck, or wiring sensors and custom APIs into a farm so it runs itself.</p>
+        <p class="rv">Outside the classroom I run the money side of student festivals, from building outreach databases of 15,000+ contacts to budgeting and allocating funds across departments.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="experience" aria-labelledby="h-exp">
+    <div class="wrap block-head">
+      <h2 id="h-exp" class="rv">Experience</h2>
+      <div class="block-body timeline" id="timeline">
+        <div class="entry rv">
+          <h3>Holani Consultants &amp; Holani Capital Advisors</h3>
+          <div class="meta"><span>Investment Research &amp; Corporate Finance Intern</span><span>May 2026 to Aug 2026</span></div>
+          <ul>
+            <li>Worked on 5 IPO mandates in aviation, logistics, engineering and jewellery: DRHPs, industry research, peer analysis, financial models and investor decks.</li>
+            <li>Wrote the 31-page industry chapter of an airport lighting company’s DRHP on India’s airport pipeline, sourcing every figure to official reports.</li>
+            <li>Built peer comparisons of 13 aviation and logistics companies for 3 IPO clients, and prepared the peer financials and air freight index for the valuation model.</li>
+            <li>Prepared 68 corrections to a 45-slide IPO investor presentation, bringing it in line with the 607-page draft prospectus.</li>
+          </ul>
+        </div>
+        <div class="entry current rv">
+          <h3>Mock Trading Platform</h3>
+          <div class="meta"><span>Algorithmic Trader</span><span>May 2025 to present</span></div>
+          <p>Managed a ~$100K simulated portfolio using technical indicators, financial statement analysis, and a minimum 1:3 risk-reward framework.</p>
+        </div>
+        <div class="entry rv">
+          <h3>Serisha By Shweta</h3>
+          <div class="meta"><span>Financial Analyst Intern</span><span>Apr 2025 to Aug 2025</span></div>
+          <p>Managed financial analysis for a premium fashion brand, tracking revenue, costs and product-level performance to inform pricing, inventory and business decisions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="leadership" aria-labelledby="h-lead">
+    <div class="wrap block-head">
+      <h2 id="h-lead" class="rv">Leadership</h2>
+      <div class="block-body">
+        <table class="ledger">
+          <tbody>
+            <tr class="rv"><td class="when">Aug 2026 to present</td><td><h3>Jazbaa, Cultural Ministry</h3><div class="pos">Head of Department, Finance, Sponsorships &amp; Procurement</div><p>Leads budgeting, sponsor engagement, procurement and vendor coordination, allocating resources across departments for cultural initiatives.</p></td></tr>
+            <tr class="rv"><td class="when">Jun 2026 to present</td><td><h3>Shatranj, The Ent Weekender</h3><div class="pos">Finance &amp; Sponsorships (DFS)</div><p>Manages event budgeting, sponsorship outreach and partner coordination to fund and run the weekender.</p></td></tr>
+            <tr class="rv"><td class="when">Jan 2026 to Apr 2026</td><td><h3>Banjaara, Ashoka University</h3><div class="pos">Head of Department, Finance &amp; Sponsorships</div><p>Built 15,000+ targeted outreach datapoints and secured ₹40L+ in sponsorships, the highest in fest history, while managing fund allocation across departments.</p></td></tr>
+            <tr class="rv"><td class="when">Jan 2026 to May 2026</td><td><h3>Ministry of Technology, Ashoka University</h3><div class="pos">Head of Department, Events</div><p>Led 15 members to develop student-facing platform features including Wordle, a budget planner and a calorie counter.</p></td></tr>
+            <tr class="rv"><td class="when">Sep 2025 to May 2026</td><td><h3>ACCESS + Environment Ministry, Ashoka University</h3><div class="pos">Head of Department, Projects</div><p>Led 20 members on sustainability projects including pond restoration and biodegradable cutlery across 15+ outlets, cutting costs through vendor consolidation.</p></td></tr>
+            <tr class="rv"><td class="when">Aug 2025 to May 2026</td><td><h3>Ashoka Investment Club</h3><div class="pos">Analyst, then Senior Analyst</div><p>Built foundations in valuation, financial statement analysis, deal process and market research through technical sessions and case discussions.</p></td></tr>
+            <tr class="rv"><td class="when">May 2024 to Mar 2025</td><td><h3>Student Council, Neerja Modi School</h3><div class="pos">President, Student Welfare Committee</div><p>Led welfare initiatives for 5,000+ students, improved student and faculty communication, and advocated for the inclusion of 100+ special children in day-to-day classrooms.</p></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="projects" aria-labelledby="h-proj">
+    <div class="wrap block-head">
+      <h2 id="h-proj" class="rv">Research &amp; projects</h2>
+      <div class="block-body proj">
+        <article class="rv">
+          <h3>Hydroponic vanilla &amp; black pepper</h3>
+          <p class="meta">Founder &amp; Researcher, Jun 2023 to Mar 2025</p>
+          <p>Built India’s first automated hydroponic vanilla farm. The model is now being scaled by the family business into a 4-acre B2B export operation.</p>
+          <ul class="figs" aria-label="Results">
+            <li class="rv">Growth cycle 3–4 years to 1.5</li><li class="rv">Nutrient efficiency +47%</li><li class="rv">Manual labour −50%</li><li class="rv">Water use −90%</li>
+          </ul>
+        </article>
+        <article class="rv">
+          <h3>High altitude balloon satellite</h3>
+          <p class="meta">Team Leader, Jul 2023 to May 2024</p>
+          <p>Led 35 students from design to launch; calculated altitude, trajectory, pressure and payload specifications and ran high-altitude ground simulations.</p>
+        </article>
+        <article class="rv">
+          <h3>Clean Neer</h3>
+          <p class="meta">Co-Founder, Mar 2023 to May 2024</p>
+          <p>Built a device measuring pH, turbidity and TDS in water, assessed Jaipur river water quality, and reached the final round of the LNMIIT Ideathon.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block edu" id="education" aria-labelledby="h-edu">
+    <div class="wrap block-head">
+      <h2 id="h-edu" class="rv">Education</h2>
+      <div class="block-body">
+        <div class="school rv">
+          <h3>Ashoka University</h3>
+          <div class="meta"><span>B.Sc. Economics &amp; Finance, minor in Computer Science</span><span>2025 to 2029 (expected)</span></div>
+          <p>Coursework: Financial Analysis with AI, Multivariable Calculus, Linear Algebra, Introduction to Computer Science, Discrete Mathematics.</p>
+        </div>
+        <div class="school rv">
+          <h3>Neerja Modi School, Jaipur</h3>
+          <div class="meta"><span>High School Diploma (CBSE)</span><span>2012 to 2025</span></div>
+          <ul class="awards">
+            <li>97% scholarship, Grades 11 and 12</li>
+            <li>AP Scholar (2024) and AP Scholar with Honors (2025)</li>
+            <li>Olympiad medals in Mathematics and Science</li>
+            <li>Academic Excellence Award, Grade 10</li>
+            <li>Yale MUN Honourable Mention</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="beyond" aria-labelledby="h-beyond">
+    <div class="wrap block-head">
+      <h2 id="h-beyond" class="rv">Beyond work</h2>
+      <div class="block-body beyond">
+        <div class="rv">
+          <h3>Project Happy Plates</h3>
+          <p class="meta">Founder, Dec 2021 to Aug 2022</p>
+          <p>Coordinated 18 eateries and 35+ volunteers during COVID-19, raised ~$1,000, sourced meals at ~$0.70 each, and fed 5,000+ people.</p>
+        </div>
+        <div class="rv">
+          <h3>ScienceScape</h3>
+          <p class="meta">Founding Member, Jun 2023 to Aug 2024</p>
+          <p>Helped launch a student science journal and a 10-part podcast that let 500+ students publish, review and discuss research.</p>
+        </div>
+        <div class="rv">
+          <h3>Badminton</h3>
+          <p class="meta">National-level player</p>
+          <p>Ranked #6 nationally in the U-17 Yonex-Sunrise All India Junior Ranking; school team captain for two years, with state and regional medals.</p>
+        </div>
+        <div class="rv">
+          <h3>Piano</h3>
+          <p class="meta">Lead player</p>
+          <p>Lead pianist for three years in a 286-student orchestra, school piano award seven years running, and Trinity merit and distinction in Grades 3, 5 and 8.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="contact" id="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <h2 id="h-contact" class="split">Let’s talk about the next mandate.</h2>
+    <p class="sub rv">I’m open to finance internship opportunities. The fastest way to reach me is email.</p>
+    <div class="channels rv">
+      <a href="mailto:yugbadola1@gmail.com"><span class="k">Email</span><span class="v">yugbadola1@gmail.com</span></a>
+      <a href="tel:+919116677154"><span class="k">Phone</span><span class="v">+91 91166 77154</span></a>
+      <!-- Paste your LinkedIn profile link between the quotes in href below. The link stays hidden until you do. -->
+      <a href="" target="_blank" rel="noopener"><span class="k">LinkedIn</span><span class="v">Yugveer Badola</span></a>
+      <a href="Yugveer_Badola_Resume.pdf" download><span class="k">Resume</span><span class="v">Download PDF</span></a>
+    </div>
+    <div class="colophon">
+      <span>© 2026 Yugveer Badola</span>
+      <span>Built with HTML and CSS, hosted on <a href="https://github.com/YugveerBadola/yugveerbadola.github.io">GitHub Pages</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- Quick jump palette -->
+<div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Quick jump">
+  <div class="palette-box">
+    <input id="pq" type="text" placeholder="Jump to a section, or type “resume”…" autocomplete="off" aria-controls="pl">
+    <ul id="pl" role="listbox"></ul>
+  </div>
+</div>
+
+<script>
+(function(){
+  // reading progress + nav border
+  var bar=document.getElementById('progress'), nav=document.querySelector('header.nav');
+  function onScroll(){
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+    nav.classList.toggle('scrolled',h.scrollTop>8);
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine=matchMedia('(pointer: fine)').matches;
+
+  // split the name into letters that rise out of a mask
+  var h1=document.getElementById('name'), txt=h1.textContent, i=0;
+  h1.setAttribute('aria-label',txt); h1.textContent='';
+  txt.split(' ').forEach(function(word,wi){
+    var w=document.createElement('span'); w.className='w'; w.setAttribute('aria-hidden','true');
+    word.split('').forEach(function(c){var ch=document.createElement('span');ch.className='ch';ch.textContent=c;ch.style.setProperty('--i',i++);w.appendChild(ch)});
+    h1.appendChild(w); if(wi===0) h1.appendChild(document.createTextNode(' '));
+  });
+
+  // split the contact headline into words
+  var ch2=document.querySelector('h2.split'), words=ch2.textContent.split(' ');
+  ch2.setAttribute('aria-label',ch2.textContent); ch2.textContent='';
+  words.forEach(function(wd,n){
+    var w=document.createElement('span');w.className='w';w.setAttribute('aria-hidden','true');
+    var wi=document.createElement('span');wi.className='wi';wi.textContent=wd;wi.style.setProperty('--i',n);
+    w.appendChild(wi);ch2.appendChild(w);if(n<words.length-1)ch2.appendChild(document.createTextNode(' '));
+  });
+
+  // staggered scroll reveals
+  var rvs=[].slice.call(document.querySelectorAll('.rv'));
+  rvs.forEach(function(el){
+    var sibs=[].filter.call(el.parentNode.children,function(c){return c.classList.contains('rv')});
+    var n=sibs.indexOf(el); el.style.setProperty('--rd',Math.min(n*0.08,0.5)+'s');
+  });
+  var targets=rvs.concat([ch2]);
+  if(reduce||!('IntersectionObserver' in window)){targets.forEach(function(el){el.classList.add('in')})}
+  else{
+    // a clipped heading has no visible area, so watch its section instead
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){(e.target._rv||e.target).classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px',threshold:0});
+    targets.forEach(function(el){
+      if(el.tagName==='H2'&&el.closest('.block')){var host=el.parentNode;host._rv=el;io.observe(host)}
+      else io.observe(el);
+    });
+  }
+
+  // experience timeline draws as you scroll through it
+  var tl=document.getElementById('timeline'), entries=[].slice.call(tl.querySelectorAll('.entry'));
+  function drawTimeline(){
+    var r=tl.getBoundingClientRect(), vh=innerHeight, start=vh*0.75;
+    var p=Math.max(0,Math.min(1,(start-r.top)/r.height));
+    tl.style.setProperty('--p',reduce?1:p);
+    entries.forEach(function(e){var er=e.getBoundingClientRect();e.classList.toggle('lit',reduce||er.top+10<start)});
+  }
+  addEventListener('scroll',drawTimeline,{passive:true}); addEventListener('resize',drawTimeline); drawTimeline();
+
+  // count the key figures up as the cover settles
+  [].forEach.call(document.querySelectorAll('.disclosure td.fig'),function(td,k){
+    var raw=td.textContent, m=raw.match(/\d+/); if(!m||reduce) return;
+    var target=+m[0], pre=raw.slice(0,m.index), post=raw.slice(m.index+m[0].length);
+    td.textContent=pre+'0'+post;
+    setTimeout(function(){
+      var t0=performance.now(), dur=1100;
+      (function tick(now){
+        var x=Math.min(1,(now-t0)/dur), e=1-Math.pow(1-x,3);
+        td.textContent=pre+Math.round(target*e)+post;
+        if(x<1) requestAnimationFrame(tick);
+      })(t0);
+    },2100+k*100);
+  });
+
+  if(!reduce&&fine){
+    // gentle 3D tilt on the cover sheet
+    var sheet=document.getElementById('sheet'), hero=document.querySelector('.hero'), ready=false;
+    setTimeout(function(){ready=true; sheet.style.animation='none'; sheet.style.opacity=1;},2300);
+    hero.addEventListener('mousemove',function(e){
+      if(!ready) return;
+      var r=sheet.getBoundingClientRect(), x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+      sheet.style.transform='rotateY('+(x*4).toFixed(2)+'deg) rotateX('+(-y*4).toFixed(2)+'deg)';
+    });
+    hero.addEventListener('mouseleave',function(){sheet.style.transform=''});
+
+    // magnetic buttons
+    [].forEach.call(document.querySelectorAll('.btn'),function(b){
+      b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.22).toFixed(1)+'px,'+((e.clientY-r.top-r.height/2)*.3).toFixed(1)+'px)'});
+      b.addEventListener('mouseleave',function(){b.style.transform=''});
+    });
+  }
+  // remove the curtain from the tree once it has lifted
+  setTimeout(function(){var c=document.querySelector('.curtain');if(c)c.remove()},reduce?0:2200);
+
+  // quick-jump palette
+  var items=[
+    {t:'About',d:'Who I am',go:'#about'},
+    {t:'Experience',d:'Holani, trading, Serisha',go:'#experience'},
+    {t:'Leadership',d:'Fests, clubs, council',go:'#leadership'},
+    {t:'Research & projects',d:'Hydroponics, HAB, Clean Neer',go:'#projects'},
+    {t:'Education',d:'Ashoka, NMS, awards',go:'#education'},
+    {t:'Beyond work',d:'Service, badminton, piano',go:'#beyond'},
+    {t:'Contact',d:'Email, phone, LinkedIn',go:'#contact'},
+    {t:'Download resume',d:'PDF',go:'Yugveer_Badola_Resume.pdf',dl:true},
+    {t:'Email Yugveer',d:'yugbadola1@gmail.com',go:'mailto:yugbadola1@gmail.com'}
+  ];
+  var pal=document.getElementById('palette'), q=document.getElementById('pq'), list=document.getElementById('pl'), sel=0, shown=items, last=null;
+  function render(){
+    var s=q.value.trim().toLowerCase();
+    shown=items.filter(function(i){return !s||(i.t+' '+i.d).toLowerCase().indexOf(s)>-1});
+    if(sel>=shown.length) sel=0;
+    list.innerHTML='';
+    shown.forEach(function(i,n){
+      var li=document.createElement('li'); li.setAttribute('role','option'); li.setAttribute('aria-selected',n===sel);
+      li.innerHTML='<b></b><span></span>'; li.firstChild.textContent=i.t; li.lastChild.textContent=i.d;
+      li.onclick=function(){run(i)}; li.onmousemove=function(){if(sel!==n){sel=n;render()}};
+      list.appendChild(li);
+    });
+  }
+  function open(){last=document.activeElement;pal.classList.add('open');q.value='';sel=0;render();q.focus()}
+  function close(){pal.classList.remove('open');if(last)last.focus()}
+  function run(i){
+    close();
+    if(i.dl){var a=document.createElement('a');a.href=i.go;a.download='';document.body.appendChild(a);a.click();a.remove();}
+    else if(i.go.charAt(0)==='#'){document.querySelector(i.go).scrollIntoView({behavior:'smooth'});}
+    else location.href=i.go;
+  }
+  var isMac=/Mac|iPhone|iPad/.test(navigator.platform); var hint=document.getElementById('paletteHint');
+  if(isMac) hint.textContent='⌘ K';
+  hint.onclick=open;
+  addEventListener('keydown',function(e){
+    if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();pal.classList.contains('open')?close():open();return}
+    if(!pal.classList.contains('open'))return;
+    if(e.key==='Escape'){close()}
+    else if(e.key==='ArrowDown'){e.preventDefault();sel=(sel+1)%shown.length;render()}
+    else if(e.key==='ArrowUp'){e.preventDefault();sel=(sel-1+shown.length)%shown.length;render()}
+    else if(e.key==='Enter'&&shown[sel]){run(shown[sel])}
+  });
+  q.addEventListener('input',function(){sel=0;render()});
+  pal.addEventListener('click',function(e){if(e.target===pal)close()});
+})();
+</script>
+</body>
+</html>
